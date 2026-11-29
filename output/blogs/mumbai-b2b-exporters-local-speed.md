@@ -1,7 +1,7 @@
 ---
 title: "Why Mumbai B2B Manufacturers & Global Industrial Exporters Businesses Lose Customers to Slow Mobile Websites"
 slug: "mumbai-b2b-exporters-local-speed"
-date: "2026-11-18"
+date: "2026-11-29"
 author: "ExtrovertNerd"
 category: "Mobile Performance & Core Web Vitals"
 city: "Mumbai"
