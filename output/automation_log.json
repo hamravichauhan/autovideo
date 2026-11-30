@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-11-29T10:49:30.631199",
-  "duration_seconds": 114.22,
+  "timestamp": "2026-11-30T12:04:12.308330",
+  "duration_seconds": 131.18,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "PHP 8.4 Released: Property Hooks, Asymmetric Visibility & OPcache JIT Surges"
+    "headline": "Speculation Rules API: Achieving True 0ms Page Navigation in Modern Browsers"
   },
   "local_track": {
     "status": "completed",
-    "city": "Mumbai",
+    "city": "Delhi NCR",
     "niche": "B2B Manufacturers & Global Industrial Exporters"
   }
 }

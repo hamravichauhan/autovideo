@@ -467,18 +467,30 @@
       "angle": "local_speed",
       "date": "2026-11-29",
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/mumbai-b2b-exporters-local-speed.md"
+    },
+    {
+      "slug": "delhi-ncr-b2b-exporters-local-speed",
+      "filename": "delhi-ncr-b2b-exporters-local-speed.md",
+      "title": "Why Delhi NCR B2B Manufacturers & Global Industrial Exporters Businesses Lose Customers to Slow Mobile Websites",
+      "city_id": "delhi-ncr",
+      "city_name": "Delhi NCR",
+      "niche_id": "b2b-exporters",
+      "niche_name": "B2B Manufacturers & Global Industrial Exporters",
+      "angle": "local_speed",
+      "date": "2026-11-30",
+      "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-b2b-exporters-local-speed.md"
     }
   ],
   "last_generated": {
-    "slug": "mumbai-b2b-exporters-local-speed",
-    "filename": "mumbai-b2b-exporters-local-speed.md",
-    "title": "Why Mumbai B2B Manufacturers & Global Industrial Exporters Businesses Lose Customers to Slow Mobile Websites",
-    "city_id": "mumbai",
-    "city_name": "Mumbai",
+    "slug": "delhi-ncr-b2b-exporters-local-speed",
+    "filename": "delhi-ncr-b2b-exporters-local-speed.md",
+    "title": "Why Delhi NCR B2B Manufacturers & Global Industrial Exporters Businesses Lose Customers to Slow Mobile Websites",
+    "city_id": "delhi-ncr",
+    "city_name": "Delhi NCR",
     "niche_id": "b2b-exporters",
     "niche_name": "B2B Manufacturers & Global Industrial Exporters",
     "angle": "local_speed",
-    "date": "2026-11-29",
-    "path": "/home/runner/work/autovideo/autovideo/output/blogs/mumbai-b2b-exporters-local-speed.md"
+    "date": "2026-11-30",
+    "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-b2b-exporters-local-speed.md"
   }
 }
