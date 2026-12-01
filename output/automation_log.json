@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-11-30T12:04:12.308330",
-  "duration_seconds": 131.18,
+  "timestamp": "2026-12-01T19:52:55.152329",
+  "duration_seconds": 101.59,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "Speculation Rules API: Achieving True 0ms Page Navigation in Modern Browsers"
+    "headline": "AVIF Image Format Becomes Universally Supported Across All Browsers & Devices"
   },
   "local_track": {
     "status": "completed",
-    "city": "Delhi NCR",
-    "niche": "B2B Manufacturers & Global Industrial Exporters"
+    "city": "Dubai",
+    "niche": "Cosmetic, Dermatology & Aesthetic Medicine Clinics"
   }
 }
