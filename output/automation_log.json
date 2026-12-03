@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-01T19:52:55.152329",
-  "duration_seconds": 101.59,
+  "timestamp": "2026-12-03T00:53:50.617388",
+  "duration_seconds": 130.16,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "AVIF Image Format Becomes Universally Supported Across All Browsers & Devices"
+    "headline": "Interaction to Next Paint (INP) is Live: Why 73% of Sluggish Sites Fail"
   },
   "local_track": {
     "status": "completed",
-    "city": "Dubai",
-    "niche": "Cosmetic, Dermatology & Aesthetic Medicine Clinics"
+    "city": "Goa",
+    "niche": "B2B Manufacturers & Global Industrial Exporters"
   }
 }
