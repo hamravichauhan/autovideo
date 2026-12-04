@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-03T00:53:50.617388",
-  "duration_seconds": 130.16,
+  "timestamp": "2026-12-04T03:28:35.555126",
+  "duration_seconds": 124.25,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "Interaction to Next Paint (INP) is Live: Why 73% of Sluggish Sites Fail"
+    "headline": "HTTP/3 & QUIC Now Powers Over 35% of Global Web Traffic"
   },
   "local_track": {
     "status": "completed",
-    "city": "Goa",
-    "niche": "B2B Manufacturers & Global Industrial Exporters"
+    "city": "Delhi NCR",
+    "niche": "Luxury Interior Designers & Architecture Studios"
   }
 }
