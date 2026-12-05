@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-04T03:28:35.555126",
-  "duration_seconds": 124.25,
+  "timestamp": "2026-12-05T11:01:57.930530",
+  "duration_seconds": 136.72,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "HTTP/3 & QUIC Now Powers Over 35% of Global Web Traffic"
+    "headline": "PHP 8.4 Released: Property Hooks, Asymmetric Visibility & OPcache JIT Surges"
   },
   "local_track": {
     "status": "completed",
-    "city": "Delhi NCR",
-    "niche": "Luxury Interior Designers & Architecture Studios"
+    "city": "Hyderabad",
+    "niche": "Cosmetic, Dermatology & Aesthetic Medicine Clinics"
   }
 }
