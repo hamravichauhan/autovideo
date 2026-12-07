@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-06T10:43:09.040364",
-  "duration_seconds": 66.55,
+  "timestamp": "2026-12-07T11:56:11.106124",
+  "duration_seconds": 97.63,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "Speculation Rules API: Achieving True 0ms Page Navigation in Modern Browsers"
+    "headline": "AVIF Image Format Becomes Universally Supported Across All Browsers & Devices"
   },
   "local_track": {
     "status": "completed",
-    "city": "Bangalore",
-    "niche": "Cosmetic, Dermatology & Aesthetic Medicine Clinics"
+    "city": "Goa",
+    "niche": "Luxury Interior Designers & Architecture Studios"
   }
 }
