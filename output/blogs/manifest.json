@@ -551,18 +551,30 @@
       "angle": "local_speed",
       "date": "2026-12-07",
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/goa-luxury-interiors-local-speed.md"
+    },
+    {
+      "slug": "bangalore-luxury-interiors-local-speed",
+      "filename": "bangalore-luxury-interiors-local-speed.md",
+      "title": "Why Bangalore Luxury Interior Designers & Architecture Studios Businesses Lose Customers to Slow Mobile Websites",
+      "city_id": "bangalore",
+      "city_name": "Bangalore",
+      "niche_id": "luxury-interiors",
+      "niche_name": "Luxury Interior Designers & Architecture Studios",
+      "angle": "local_speed",
+      "date": "2026-12-08",
+      "path": "/home/runner/work/autovideo/autovideo/output/blogs/bangalore-luxury-interiors-local-speed.md"
     }
   ],
   "last_generated": {
-    "slug": "goa-luxury-interiors-local-speed",
-    "filename": "goa-luxury-interiors-local-speed.md",
-    "title": "Why Goa Luxury Interior Designers & Architecture Studios Businesses Lose Customers to Slow Mobile Websites",
-    "city_id": "goa",
-    "city_name": "Goa",
+    "slug": "bangalore-luxury-interiors-local-speed",
+    "filename": "bangalore-luxury-interiors-local-speed.md",
+    "title": "Why Bangalore Luxury Interior Designers & Architecture Studios Businesses Lose Customers to Slow Mobile Websites",
+    "city_id": "bangalore",
+    "city_name": "Bangalore",
     "niche_id": "luxury-interiors",
     "niche_name": "Luxury Interior Designers & Architecture Studios",
     "angle": "local_speed",
-    "date": "2026-12-07",
-    "path": "/home/runner/work/autovideo/autovideo/output/blogs/goa-luxury-interiors-local-speed.md"
+    "date": "2026-12-08",
+    "path": "/home/runner/work/autovideo/autovideo/output/blogs/bangalore-luxury-interiors-local-speed.md"
   }
 }
