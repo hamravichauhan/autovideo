@@ -1,7 +1,7 @@
 ---
 title: "Why Hyderabad B2B Manufacturers & Global Industrial Exporters Businesses Lose Customers to Slow Mobile Websites"
 slug: "hyderabad-b2b-exporters-local-speed"
-date: "2026-11-21"
+date: "2026-12-09"
 author: "ExtrovertNerd"
 category: "Mobile Performance & Core Web Vitals"
 city: "Hyderabad"
