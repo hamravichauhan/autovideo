@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-09T15:17:18.305498",
-  "duration_seconds": 129.07,
+  "timestamp": "2026-12-10T17:08:37.238263",
+  "duration_seconds": 106.85,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "Interaction to Next Paint (INP) is Live: Why 73% of Sluggish Sites Fail"
+    "headline": "HTTP/3 & QUIC Now Powers Over 35% of Global Web Traffic"
   },
   "local_track": {
     "status": "completed",
-    "city": "Hyderabad",
+    "city": "Bangalore",
     "niche": "B2B Manufacturers & Global Industrial Exporters"
   }
 }
