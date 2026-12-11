@@ -587,18 +587,30 @@
       "angle": "local_speed",
       "date": "2026-12-10",
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/bangalore-b2b-exporters-local-speed.md"
+    },
+    {
+      "slug": "hyderabad-luxury-interiors-local-speed",
+      "filename": "hyderabad-luxury-interiors-local-speed.md",
+      "title": "Why Hyderabad Luxury Interior Designers & Architecture Studios Businesses Lose Customers to Slow Mobile Websites",
+      "city_id": "hyderabad",
+      "city_name": "Hyderabad",
+      "niche_id": "luxury-interiors",
+      "niche_name": "Luxury Interior Designers & Architecture Studios",
+      "angle": "local_speed",
+      "date": "2026-12-11",
+      "path": "/home/runner/work/autovideo/autovideo/output/blogs/hyderabad-luxury-interiors-local-speed.md"
     }
   ],
   "last_generated": {
-    "slug": "bangalore-b2b-exporters-local-speed",
-    "filename": "bangalore-b2b-exporters-local-speed.md",
-    "title": "Why Bangalore B2B Manufacturers & Global Industrial Exporters Businesses Lose Customers to Slow Mobile Websites",
-    "city_id": "bangalore",
-    "city_name": "Bangalore",
-    "niche_id": "b2b-exporters",
-    "niche_name": "B2B Manufacturers & Global Industrial Exporters",
+    "slug": "hyderabad-luxury-interiors-local-speed",
+    "filename": "hyderabad-luxury-interiors-local-speed.md",
+    "title": "Why Hyderabad Luxury Interior Designers & Architecture Studios Businesses Lose Customers to Slow Mobile Websites",
+    "city_id": "hyderabad",
+    "city_name": "Hyderabad",
+    "niche_id": "luxury-interiors",
+    "niche_name": "Luxury Interior Designers & Architecture Studios",
     "angle": "local_speed",
-    "date": "2026-12-10",
-    "path": "/home/runner/work/autovideo/autovideo/output/blogs/bangalore-b2b-exporters-local-speed.md"
+    "date": "2026-12-11",
+    "path": "/home/runner/work/autovideo/autovideo/output/blogs/hyderabad-luxury-interiors-local-speed.md"
   }
 }
