@@ -1,25 +1,25 @@
 # ExtrovertNerd Outbound Prospecting Deck
 
-> **Market:** Dubai • **Niche:** B2B Manufacturers & Global Industrial Exporters
-> **Generated Date:** 2026-12-12 • **Studio:** ExtrovertNerd
+> **Market:** Dubai • **Niche:** Upscale Restaurants, Cafes & Lounges
+> **Generated Date:** 2026-12-13 • **Studio:** ExtrovertNerd
 
 ---
 
-## 1. TG Star Foodstuff Trading L.L.C (Dubai) [🟢 VERIFIED REAL BUSINESS]
+## 1. CÉ LA VI Dubai (Dubai) [🟢 VERIFIED REAL BUSINESS]
 
-- **Website:** https://tgstar.ae/
-- **Phone / WhatsApp:** `Phone: +971 54 547 9952 `
-- **Current Mobile Speed:** `1.76s` (PageSpeed: `60/100`)
-- **Platform Detected:** Custom Web Architecture
-- **Est. Revenue Leak:** ₹5,00,000/mo
+- **Website:** https://dxb.celavi.com/
+- **Phone / WhatsApp:** `Phone: +971 4 582 6111 `
+- **Current Mobile Speed:** `0.45s` (PageSpeed: `94/100`)
+- **Platform Detected:** Webflow
+- **Est. Revenue Leak:** $6,200/mo
 
 ### 📱 Copy/Paste WhatsApp Message:
 ```text
-Hey team TG Star Foodstuff Trading L.L.C! 👋
+Hey team CÉ LA VI Dubai! 👋
 
-I was reviewing leading B2B Export Manufacturer websites in Dubai on mobile 4G yesterday and came across your site (https://tgstar.ae/).
+I was reviewing leading Fine-Dining Restaurant websites in Dubai on mobile 4G yesterday and came across your site (https://dxb.celavi.com/).
 
-Love your work, but running a quick mobile speed test shows the site takes ~1.76s to load on Jio/Airtel networks (Custom Web Architecture scripts), which typically causes 35–45% of mobile visitors and ad clicks to bounce before seeing your portfolio or booking.
+Love your work, but running a quick mobile speed test shows the site takes ~0.45s to load on Jio/Airtel networks (Webflow scripts), which typically causes 35–45% of mobile visitors and ad clicks to bounce before seeing your portfolio or booking.
 
 I recorded a quick 60-second screen breakdown showing the 2 exact bottlenecks and how to fix them for sub-400ms speed. Would you like me to share the link here?
 
@@ -27,26 +27,26 @@ I recorded a quick 60-second screen breakdown showing the 2 exact bottlenecks an
 ```
 
 ### ✉️ Copy/Paste Cold Email:
-**Subject:** `Mobile speed audit for TG Star Foodstuff Trading L.L.C (Dubai) — 60/100 PageSpeed teardown`
+**Subject:** `Mobile speed audit for CÉ LA VI Dubai (Dubai) — 94/100 PageSpeed teardown`
 
 ```text
-Hi TG Star Foodstuff Trading L.L.C Team,
+Hi CÉ LA VI Dubai Team,
 
 I hope your week is off to a great start.
 
-We are ExtrovertNerd (https://extrovertnerd.com), a bespoke web architecture studio. We engineer high-speed custom web architectures and automated booking portals for luxury brands and leading B2B Manufacturers & Global Industrial Exporters.
+We are ExtrovertNerd (https://extrovertnerd.com), a bespoke web architecture studio. We engineer high-speed custom web architectures and automated booking portals for luxury brands and leading Upscale Restaurants, Cafes & Lounges.
 
-While researching premier B2B Manufacturers & Global Industrial Exporters in Dubai, our lab ran a mobile Core Web Vitals diagnostic on https://tgstar.ae/. Here is what our crawler detected:
+While researching premier Upscale Restaurants, Cafes & Lounges in Dubai, our lab ran a mobile Core Web Vitals diagnostic on https://dxb.celavi.com/. Here is what our crawler detected:
 
-• Mobile PageSpeed Score: 60/100 (Google Core Web Vitals: Failed)
-• Mobile Load Time: 1.76s on 4G network
-• Detected Architecture: Custom Web Architecture
+• Mobile PageSpeed Score: 94/100 (Google Core Web Vitals: Failed)
+• Mobile Load Time: 0.45s on 4G network
+• Detected Architecture: Webflow
 • Primary Bottleneck: JavaScript execution stall & layout shifts
 
 In our client case studies, slashing mobile load times below 0.4s consistently lifts conversion rates by +35% to +50%.
 
 You can verify your live diagnostic on our free interactive speed checker tool:
-👉 https://extrovertnerd.com/speed-checker?url=https%3A%2F%2Ftgstar.ae%2F
+👉 https://extrovertnerd.com/speed-checker?url=https%3A%2F%2Fdxb.celavi.com%2F
 
 I’ve recorded a complimentary 60-second screen recording breaking down the top code fixes. If you'd like to watch it, simply reply 'YES' to this email and I'll send it right over.
 
@@ -60,26 +60,26 @@ WhatsApp Direct: https://wa.me/15551234567?text=Hey+ExtrovertNerd%21+I+saw+your+
 
 ### 💬 Copy/Paste Instagram/LinkedIn DM:
 ```text
-Hey team TG Star Foodstuff Trading L.L.C! Found your profile while researching premier B2B Manufacturers & Global Industrial Exporters in Dubai. Noticed your mobile website takes 1.76s to render due to heavy Custom Web Architecture scripts. I put together a free 60-second screen recording showing how to get this loading in 0.3s. Mind if I send you the link here? — ExtrovertNerd
+Hey team CÉ LA VI Dubai! Found your profile while researching premier Upscale Restaurants, Cafes & Lounges in Dubai. Noticed your mobile website takes 0.45s to render due to heavy Webflow scripts. I put together a free 60-second screen recording showing how to get this loading in 0.3s. Mind if I send you the link here? — ExtrovertNerd
 ```
 
 ---
 
-## 2. Adam General Trading LLC (Dubai) [🟢 VERIFIED REAL BUSINESS]
+## 2. Dinner In The Sky (Dubai) [🟢 VERIFIED REAL BUSINESS]
 
-- **Website:** https://adamsgroupuae.com/
-- **Phone / WhatsApp:** `Phone: +971 4 368 5221 `
-- **Current Mobile Speed:** `10.61s` (PageSpeed: `27/100`)
+- **Website:** https://dinnerinthesky.ae/
+- **Phone / WhatsApp:** `Phone: +971 58 819 3296 `
+- **Current Mobile Speed:** `1.23s` (PageSpeed: `55/100`)
 - **Platform Detected:** Custom Web Architecture
-- **Est. Revenue Leak:** ₹5,00,000/mo
+- **Est. Revenue Leak:** $6,200/mo
 
 ### 📱 Copy/Paste WhatsApp Message:
 ```text
-Hey team Adam General Trading LLC! 👋
+Hey team Dinner In The Sky! 👋
 
-I was reviewing leading B2B Export Manufacturer websites in Dubai on mobile 4G yesterday and came across your site (https://adamsgroupuae.com/).
+I was reviewing leading Fine-Dining Restaurant websites in Dubai on mobile 4G yesterday and came across your site (https://dinnerinthesky.ae/).
 
-Love your work, but running a quick mobile speed test shows the site takes ~10.61s to load on Jio/Airtel networks (Custom Web Architecture scripts), which typically causes 35–45% of mobile visitors and ad clicks to bounce before seeing your portfolio or booking.
+Love your work, but running a quick mobile speed test shows the site takes ~1.23s to load on Jio/Airtel networks (Custom Web Architecture scripts), which typically causes 35–45% of mobile visitors and ad clicks to bounce before seeing your portfolio or booking.
 
 I recorded a quick 60-second screen breakdown showing the 2 exact bottlenecks and how to fix them for sub-400ms speed. Would you like me to share the link here?
 
@@ -87,26 +87,26 @@ I recorded a quick 60-second screen breakdown showing the 2 exact bottlenecks an
 ```
 
 ### ✉️ Copy/Paste Cold Email:
-**Subject:** `Mobile speed audit for Adam General Trading LLC (Dubai) — 27/100 PageSpeed teardown`
+**Subject:** `Mobile speed audit for Dinner In The Sky (Dubai) — 55/100 PageSpeed teardown`
 
 ```text
-Hi Adam General Trading LLC Team,
+Hi Dinner In The Sky Team,
 
 I hope your week is off to a great start.
 
-We are ExtrovertNerd (https://extrovertnerd.com), a bespoke web architecture studio. We engineer high-speed custom web architectures and automated booking portals for luxury brands and leading B2B Manufacturers & Global Industrial Exporters.
+We are ExtrovertNerd (https://extrovertnerd.com), a bespoke web architecture studio. We engineer high-speed custom web architectures and automated booking portals for luxury brands and leading Upscale Restaurants, Cafes & Lounges.
 
-While researching premier B2B Manufacturers & Global Industrial Exporters in Dubai, our lab ran a mobile Core Web Vitals diagnostic on https://adamsgroupuae.com/. Here is what our crawler detected:
+While researching premier Upscale Restaurants, Cafes & Lounges in Dubai, our lab ran a mobile Core Web Vitals diagnostic on https://dinnerinthesky.ae/. Here is what our crawler detected:
 
-• Mobile PageSpeed Score: 27/100 (Google Core Web Vitals: Failed)
-• Mobile Load Time: 10.61s on 4G network
+• Mobile PageSpeed Score: 55/100 (Google Core Web Vitals: Failed)
+• Mobile Load Time: 1.23s on 4G network
 • Detected Architecture: Custom Web Architecture
 • Primary Bottleneck: JavaScript execution stall & layout shifts
 
 In our client case studies, slashing mobile load times below 0.4s consistently lifts conversion rates by +35% to +50%.
 
 You can verify your live diagnostic on our free interactive speed checker tool:
-👉 https://extrovertnerd.com/speed-checker?url=https%3A%2F%2Fadamsgroupuae.com%2F
+👉 https://extrovertnerd.com/speed-checker?url=https%3A%2F%2Fdinnerinthesky.ae%2F
 
 I’ve recorded a complimentary 60-second screen recording breaking down the top code fixes. If you'd like to watch it, simply reply 'YES' to this email and I'll send it right over.
 
@@ -120,26 +120,26 @@ WhatsApp Direct: https://wa.me/15551234567?text=Hey+ExtrovertNerd%21+I+saw+your+
 
 ### 💬 Copy/Paste Instagram/LinkedIn DM:
 ```text
-Hey team Adam General Trading LLC! Found your profile while researching premier B2B Manufacturers & Global Industrial Exporters in Dubai. Noticed your mobile website takes 10.61s to render due to heavy Custom Web Architecture scripts. I put together a free 60-second screen recording showing how to get this loading in 0.3s. Mind if I send you the link here? — ExtrovertNerd
+Hey team Dinner In The Sky! Found your profile while researching premier Upscale Restaurants, Cafes & Lounges in Dubai. Noticed your mobile website takes 1.23s to render due to heavy Custom Web Architecture scripts. I put together a free 60-second screen recording showing how to get this loading in 0.3s. Mind if I send you the link here? — ExtrovertNerd
 ```
 
 ---
 
-## 3. Treasure Orbit Group (Dubai) [🟢 VERIFIED REAL BUSINESS]
+## 3. Atmosphere Burj Khalifa (Dubai) [🟢 VERIFIED REAL BUSINESS]
 
-- **Website:** http://www.treasure-orbit.com/
-- **Phone / WhatsApp:** `Phone: +971 4 226 4132 `
-- **Current Mobile Speed:** `1.63s` (PageSpeed: `64/100`)
+- **Website:** https://www.atmosphereburjkhalifa.com/
+- **Phone / WhatsApp:** `Phone: +971 4 888 3828 `
+- **Current Mobile Speed:** `0.41s` (PageSpeed: `96/100`)
 - **Platform Detected:** Custom Web Architecture
-- **Est. Revenue Leak:** ₹5,00,000/mo
+- **Est. Revenue Leak:** $6,200/mo
 
 ### 📱 Copy/Paste WhatsApp Message:
 ```text
-Hey team Treasure Orbit Group! 👋
+Hey team Atmosphere Burj Khalifa! 👋
 
-I was reviewing leading B2B Export Manufacturer websites in Dubai on mobile 4G yesterday and came across your site (http://www.treasure-orbit.com/).
+I was reviewing leading Fine-Dining Restaurant websites in Dubai on mobile 4G yesterday and came across your site (https://www.atmosphereburjkhalifa.com/).
 
-Love your work, but running a quick mobile speed test shows the site takes ~1.63s to load on Jio/Airtel networks (Custom Web Architecture scripts), which typically causes 35–45% of mobile visitors and ad clicks to bounce before seeing your portfolio or booking.
+Love your work, but running a quick mobile speed test shows the site takes ~0.41s to load on Jio/Airtel networks (Custom Web Architecture scripts), which typically causes 35–45% of mobile visitors and ad clicks to bounce before seeing your portfolio or booking.
 
 I recorded a quick 60-second screen breakdown showing the 2 exact bottlenecks and how to fix them for sub-400ms speed. Would you like me to share the link here?
 
@@ -147,26 +147,26 @@ I recorded a quick 60-second screen breakdown showing the 2 exact bottlenecks an
 ```
 
 ### ✉️ Copy/Paste Cold Email:
-**Subject:** `Mobile speed audit for Treasure Orbit Group (Dubai) — 64/100 PageSpeed teardown`
+**Subject:** `Mobile speed audit for Atmosphere Burj Khalifa (Dubai) — 96/100 PageSpeed teardown`
 
 ```text
-Hi Treasure Orbit Group Team,
+Hi Atmosphere Burj Khalifa Team,
 
 I hope your week is off to a great start.
 
-We are ExtrovertNerd (https://extrovertnerd.com), a bespoke web architecture studio. We engineer high-speed custom web architectures and automated booking portals for luxury brands and leading B2B Manufacturers & Global Industrial Exporters.
+We are ExtrovertNerd (https://extrovertnerd.com), a bespoke web architecture studio. We engineer high-speed custom web architectures and automated booking portals for luxury brands and leading Upscale Restaurants, Cafes & Lounges.
 
-While researching premier B2B Manufacturers & Global Industrial Exporters in Dubai, our lab ran a mobile Core Web Vitals diagnostic on http://www.treasure-orbit.com/. Here is what our crawler detected:
+While researching premier Upscale Restaurants, Cafes & Lounges in Dubai, our lab ran a mobile Core Web Vitals diagnostic on https://www.atmosphereburjkhalifa.com/. Here is what our crawler detected:
 
-• Mobile PageSpeed Score: 64/100 (Google Core Web Vitals: Failed)
-• Mobile Load Time: 1.63s on 4G network
+• Mobile PageSpeed Score: 96/100 (Google Core Web Vitals: Failed)
+• Mobile Load Time: 0.41s on 4G network
 • Detected Architecture: Custom Web Architecture
 • Primary Bottleneck: JavaScript execution stall & layout shifts
 
 In our client case studies, slashing mobile load times below 0.4s consistently lifts conversion rates by +35% to +50%.
 
 You can verify your live diagnostic on our free interactive speed checker tool:
-👉 https://extrovertnerd.com/speed-checker?url=http%3A%2F%2Fwww.treasure-orbit.com%2F
+👉 https://extrovertnerd.com/speed-checker?url=https%3A%2F%2Fwww.atmosphereburjkhalifa.com%2F
 
 I’ve recorded a complimentary 60-second screen recording breaking down the top code fixes. If you'd like to watch it, simply reply 'YES' to this email and I'll send it right over.
 
@@ -180,7 +180,7 @@ WhatsApp Direct: https://wa.me/15551234567?text=Hey+ExtrovertNerd%21+I+saw+your+
 
 ### 💬 Copy/Paste Instagram/LinkedIn DM:
 ```text
-Hey team Treasure Orbit Group! Found your profile while researching premier B2B Manufacturers & Global Industrial Exporters in Dubai. Noticed your mobile website takes 1.63s to render due to heavy Custom Web Architecture scripts. I put together a free 60-second screen recording showing how to get this loading in 0.3s. Mind if I send you the link here? — ExtrovertNerd
+Hey team Atmosphere Burj Khalifa! Found your profile while researching premier Upscale Restaurants, Cafes & Lounges in Dubai. Noticed your mobile website takes 0.41s to render due to heavy Custom Web Architecture scripts. I put together a free 60-second screen recording showing how to get this loading in 0.3s. Mind if I send you the link here? — ExtrovertNerd
 ```
 
 ---

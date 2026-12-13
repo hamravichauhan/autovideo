@@ -133,18 +133,6 @@
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-fashion-boutiques-local-speed.md"
     },
     {
-      "slug": "dubai-restaurants-local-speed",
-      "filename": "dubai-restaurants-local-speed.md",
-      "title": "Why Dubai Upscale Restaurants, Cafes & Lounges Businesses Lose Customers to Slow Mobile Websites",
-      "city_id": "dubai",
-      "city_name": "Dubai",
-      "niche_id": "restaurants",
-      "niche_name": "Upscale Restaurants, Cafes & Lounges",
-      "angle": "local_speed",
-      "date": "2026-10-23",
-      "path": "/home/runner/work/autovideo/autovideo/output/blogs/dubai-restaurants-local-speed.md"
-    },
-    {
       "slug": "mumbai-restaurants-local-speed",
       "filename": "mumbai-restaurants-local-speed.md",
       "title": "Why Mumbai Upscale Restaurants, Cafes & Lounges Businesses Lose Customers to Slow Mobile Websites",
@@ -611,18 +599,30 @@
       "angle": "local_speed",
       "date": "2026-12-12",
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/dubai-b2b-exporters-local-speed.md"
+    },
+    {
+      "slug": "dubai-restaurants-local-speed",
+      "filename": "dubai-restaurants-local-speed.md",
+      "title": "Why Dubai Upscale Restaurants, Cafes & Lounges Businesses Lose Customers to Slow Mobile Websites",
+      "city_id": "dubai",
+      "city_name": "Dubai",
+      "niche_id": "restaurants",
+      "niche_name": "Upscale Restaurants, Cafes & Lounges",
+      "angle": "local_speed",
+      "date": "2026-12-13",
+      "path": "/home/runner/work/autovideo/autovideo/output/blogs/dubai-restaurants-local-speed.md"
     }
   ],
   "last_generated": {
-    "slug": "dubai-b2b-exporters-local-speed",
-    "filename": "dubai-b2b-exporters-local-speed.md",
-    "title": "Why Dubai B2B Manufacturers & Global Industrial Exporters Businesses Lose Customers to Slow Mobile Websites",
+    "slug": "dubai-restaurants-local-speed",
+    "filename": "dubai-restaurants-local-speed.md",
+    "title": "Why Dubai Upscale Restaurants, Cafes & Lounges Businesses Lose Customers to Slow Mobile Websites",
     "city_id": "dubai",
     "city_name": "Dubai",
-    "niche_id": "b2b-exporters",
-    "niche_name": "B2B Manufacturers & Global Industrial Exporters",
+    "niche_id": "restaurants",
+    "niche_name": "Upscale Restaurants, Cafes & Lounges",
     "angle": "local_speed",
-    "date": "2026-12-12",
-    "path": "/home/runner/work/autovideo/autovideo/output/blogs/dubai-b2b-exporters-local-speed.md"
+    "date": "2026-12-13",
+    "path": "/home/runner/work/autovideo/autovideo/output/blogs/dubai-restaurants-local-speed.md"
   }
 }

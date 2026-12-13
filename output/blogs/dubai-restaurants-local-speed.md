@@ -1,7 +1,7 @@
 ---
 title: "Why Dubai Upscale Restaurants, Cafes & Lounges Businesses Lose Customers to Slow Mobile Websites"
 slug: "dubai-restaurants-local-speed"
-date: "2026-10-23"
+date: "2026-12-13"
 author: "ExtrovertNerd"
 category: "Mobile Performance & Core Web Vitals"
 city: "Dubai"
