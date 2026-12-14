@@ -1,7 +1,7 @@
 ---
 title: "Why Goa Boutique Fashion & Designer Labels Businesses Lose Customers to Slow Mobile Websites"
 slug: "goa-fashion-boutiques-local-speed"
-date: "2026-11-06"
+date: "2026-12-14"
 author: "ExtrovertNerd"
 category: "Mobile Performance & Core Web Vitals"
 city: "Goa"

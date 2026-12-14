@@ -241,18 +241,6 @@
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/dubai-real-estate-local-speed.md"
     },
     {
-      "slug": "goa-fashion-boutiques-local-speed",
-      "filename": "goa-fashion-boutiques-local-speed.md",
-      "title": "Why Goa Boutique Fashion & Designer Labels Businesses Lose Customers to Slow Mobile Websites",
-      "city_id": "goa",
-      "city_name": "Goa",
-      "niche_id": "fashion-boutiques",
-      "niche_name": "Boutique Fashion & Designer Labels",
-      "angle": "local_speed",
-      "date": "2026-11-06",
-      "path": "/home/runner/work/autovideo/autovideo/output/blogs/goa-fashion-boutiques-local-speed.md"
-    },
-    {
       "slug": "delhi-ncr-real-estate-local-speed",
       "filename": "delhi-ncr-real-estate-local-speed.md",
       "title": "Why Delhi NCR Luxury Real Estate & Villa Brokerages Businesses Lose Customers to Slow Mobile Websites",
@@ -611,18 +599,30 @@
       "angle": "local_speed",
       "date": "2026-12-13",
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/dubai-restaurants-local-speed.md"
+    },
+    {
+      "slug": "goa-fashion-boutiques-local-speed",
+      "filename": "goa-fashion-boutiques-local-speed.md",
+      "title": "Why Goa Boutique Fashion & Designer Labels Businesses Lose Customers to Slow Mobile Websites",
+      "city_id": "goa",
+      "city_name": "Goa",
+      "niche_id": "fashion-boutiques",
+      "niche_name": "Boutique Fashion & Designer Labels",
+      "angle": "local_speed",
+      "date": "2026-12-14",
+      "path": "/home/runner/work/autovideo/autovideo/output/blogs/goa-fashion-boutiques-local-speed.md"
     }
   ],
   "last_generated": {
-    "slug": "dubai-restaurants-local-speed",
-    "filename": "dubai-restaurants-local-speed.md",
-    "title": "Why Dubai Upscale Restaurants, Cafes & Lounges Businesses Lose Customers to Slow Mobile Websites",
-    "city_id": "dubai",
-    "city_name": "Dubai",
-    "niche_id": "restaurants",
-    "niche_name": "Upscale Restaurants, Cafes & Lounges",
+    "slug": "goa-fashion-boutiques-local-speed",
+    "filename": "goa-fashion-boutiques-local-speed.md",
+    "title": "Why Goa Boutique Fashion & Designer Labels Businesses Lose Customers to Slow Mobile Websites",
+    "city_id": "goa",
+    "city_name": "Goa",
+    "niche_id": "fashion-boutiques",
+    "niche_name": "Boutique Fashion & Designer Labels",
     "angle": "local_speed",
-    "date": "2026-12-13",
-    "path": "/home/runner/work/autovideo/autovideo/output/blogs/dubai-restaurants-local-speed.md"
+    "date": "2026-12-14",
+    "path": "/home/runner/work/autovideo/autovideo/output/blogs/goa-fashion-boutiques-local-speed.md"
   }
 }
