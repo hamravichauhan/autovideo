@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-14T17:52:29.098475",
-  "duration_seconds": 96.93,
+  "timestamp": "2026-12-15T21:59:49.663528",
+  "duration_seconds": 234.76,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "Cross-Document View Transitions: Native App Animations Across Multi-Page Apps"
+    "headline": "Interaction to Next Paint (INP) is Live: Why 73% of Sluggish Sites Fail"
   },
   "local_track": {
     "status": "completed",
