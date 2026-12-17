@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-16T13:40:24.258318",
-  "duration_seconds": 237.15,
+  "timestamp": "2026-12-17T08:44:31.269610",
+  "duration_seconds": 213.73,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "HTTP/3 & QUIC Now Powers Over 35% of Global Web Traffic"
+    "headline": "PHP 8.4 Released: Property Hooks, Asymmetric Visibility & OPcache JIT Surges"
   },
   "local_track": {
     "status": "completed",
-    "city": "Mumbai",
+    "city": "Hyderabad",
     "niche": "Luxury Real Estate & Villa Brokerages"
   }
 }
