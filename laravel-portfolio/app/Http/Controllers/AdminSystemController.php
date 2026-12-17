@@ -101,7 +101,7 @@ class AdminSystemController
             'WHATSAPP_PHONE_NUMBER' => request('whatsapp_phone_number', '15551234567'),
             'WHATSAPP_DEFAULT_MESSAGE' => request('whatsapp_default_message', 'Hey ExtrovertNerd! I saw your engineering work and want a free 5-point website speed audit.'),
             'GOOGLE_FORM_INTAKE_URL' => request('google_form_intake_url', ''),
-            'TELEGRAM_BOT_TOKEN' => request('telegram_bot_token', '80208646:AAHbnjZm0ZhHrxXLkamH8yF7ozkmBX2zurw'),
+            'TELEGRAM_BOT_TOKEN' => request('telegram_bot_token', ''),
             'TELEGRAM_CHAT_ID' => request('telegram_chat_id', '1432790039'),
             'META_ACCESS_TOKEN' => request('meta_access_token', ''),
             'INSTAGRAM_ACCOUNT_ID' => request('instagram_account_id', ''),

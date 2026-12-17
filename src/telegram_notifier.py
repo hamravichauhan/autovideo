@@ -42,7 +42,7 @@ class TelegramNotifier:
             bot_token
             or getattr(config, "telegram_bot_token", None)
             or os.getenv("TELEGRAM_BOT_TOKEN")
-            or "8580208646:AAHbnjZm0ZhHrxXLkamH8yF7ozkmBX2zurw"
+            or ""
         ).strip()
         self.chat_id = (
             chat_id

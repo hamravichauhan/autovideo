@@ -240,7 +240,7 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                     <div class="space-y-1">
                         <label class="text-xs font-mono text-sky-400 uppercase font-bold">Telegram Bot HTTP API Token</label>
-                        <input type="text" name="telegram_bot_token" value="{{ $envVars['TELEGRAM_BOT_TOKEN'] ?? '80208646:AAHbnjZm0ZhHrxXLkamH8yF7ozkmBX2zurw' }}" class="w-full bg-slate-950 border border-sky-500/30 rounded-xl px-4 py-2 text-white text-xs font-mono" placeholder="1234567890:AAHbnjZm0ZhHrxXLkamH8yF7ozkmBX2zurw">
+                        <input type="text" name="telegram_bot_token" value="{{ $envVars['TELEGRAM_BOT_TOKEN'] ?? '' }}" class="w-full bg-slate-950 border border-sky-500/30 rounded-xl px-4 py-2 text-white text-xs font-mono" placeholder="Enter your Telegram Bot token">
                     </div>
                     <div class="space-y-1">
                         <label class="text-xs font-mono text-sky-400 uppercase font-bold">Telegram Chat ID / User ID</label>

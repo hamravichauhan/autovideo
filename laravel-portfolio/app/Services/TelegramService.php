@@ -15,7 +15,7 @@ class TelegramService
 
     public function __construct(?string $token = null, ?string $chatId = null)
     {
-        $this->botToken = trim($token ?: (getenv('TELEGRAM_BOT_TOKEN') ?: '80208646:AAHbnjZm0ZhHrxXLkamH8yF7ozkmBX2zurw'));
+        $this->botToken = trim($token ?: (getenv('TELEGRAM_BOT_TOKEN') ?: ''));
         $this->chatId = trim($chatId ?: (getenv('TELEGRAM_CHAT_ID') ?: '1432790039'));
         $this->baseUrl = "https://api.telegram.org/bot{$this->botToken}";
     }
