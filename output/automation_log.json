@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-17T08:44:31.269610",
-  "duration_seconds": 213.73,
+  "timestamp": "2026-12-18T08:38:43.903502",
+  "duration_seconds": 227.42,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "PHP 8.4 Released: Property Hooks, Asymmetric Visibility & OPcache JIT Surges"
+    "headline": "Speculation Rules API: Achieving True 0ms Page Navigation in Modern Browsers"
   },
   "local_track": {
     "status": "completed",
-    "city": "Hyderabad",
-    "niche": "Luxury Real Estate & Villa Brokerages"
+    "city": "Delhi NCR",
+    "niche": "Cosmetic, Dermatology & Aesthetic Medicine Clinics"
   }
 }
