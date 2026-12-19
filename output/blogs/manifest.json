@@ -541,18 +541,6 @@
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/hyderabad-luxury-interiors-local-speed.md"
     },
     {
-      "slug": "dubai-b2b-exporters-local-speed",
-      "filename": "dubai-b2b-exporters-local-speed.md",
-      "title": "Why Dubai B2B Manufacturers & Global Industrial Exporters Businesses Lose Customers to Slow Mobile Websites",
-      "city_id": "dubai",
-      "city_name": "Dubai",
-      "niche_id": "b2b-exporters",
-      "niche_name": "B2B Manufacturers & Global Industrial Exporters",
-      "angle": "local_speed",
-      "date": "2026-12-12",
-      "path": "/home/runner/work/autovideo/autovideo/output/blogs/dubai-b2b-exporters-local-speed.md"
-    },
-    {
       "slug": "dubai-restaurants-local-speed",
       "filename": "dubai-restaurants-local-speed.md",
       "title": "Why Dubai Upscale Restaurants, Cafes & Lounges Businesses Lose Customers to Slow Mobile Websites",
@@ -611,18 +599,30 @@
       "angle": "local_speed",
       "date": "2026-12-18",
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-aesthetic-clinics-local-speed.md"
+    },
+    {
+      "slug": "dubai-b2b-exporters-local-speed",
+      "filename": "dubai-b2b-exporters-local-speed.md",
+      "title": "Why Dubai B2B Manufacturers & Global Industrial Exporters Businesses Lose Customers to Slow Mobile Websites",
+      "city_id": "dubai",
+      "city_name": "Dubai",
+      "niche_id": "b2b-exporters",
+      "niche_name": "B2B Manufacturers & Global Industrial Exporters",
+      "angle": "local_speed",
+      "date": "2026-12-19",
+      "path": "/home/runner/work/autovideo/autovideo/output/blogs/dubai-b2b-exporters-local-speed.md"
     }
   ],
   "last_generated": {
-    "slug": "delhi-ncr-aesthetic-clinics-local-speed",
-    "filename": "delhi-ncr-aesthetic-clinics-local-speed.md",
-    "title": "Why Delhi NCR Cosmetic, Dermatology & Aesthetic Medicine Clinics Businesses Lose Customers to Slow Mobile Websites",
-    "city_id": "delhi-ncr",
-    "city_name": "Delhi NCR",
-    "niche_id": "aesthetic-clinics",
-    "niche_name": "Cosmetic, Dermatology & Aesthetic Medicine Clinics",
+    "slug": "dubai-b2b-exporters-local-speed",
+    "filename": "dubai-b2b-exporters-local-speed.md",
+    "title": "Why Dubai B2B Manufacturers & Global Industrial Exporters Businesses Lose Customers to Slow Mobile Websites",
+    "city_id": "dubai",
+    "city_name": "Dubai",
+    "niche_id": "b2b-exporters",
+    "niche_name": "B2B Manufacturers & Global Industrial Exporters",
     "angle": "local_speed",
-    "date": "2026-12-18",
-    "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-aesthetic-clinics-local-speed.md"
+    "date": "2026-12-19",
+    "path": "/home/runner/work/autovideo/autovideo/output/blogs/dubai-b2b-exporters-local-speed.md"
   }
 }
