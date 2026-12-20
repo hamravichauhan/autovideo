@@ -565,18 +565,6 @@
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/goa-fashion-boutiques-local-speed.md"
     },
     {
-      "slug": "mumbai-real-estate-local-speed",
-      "filename": "mumbai-real-estate-local-speed.md",
-      "title": "Why Mumbai Luxury Real Estate & Villa Brokerages Businesses Lose Customers to Slow Mobile Websites",
-      "city_id": "mumbai",
-      "city_name": "Mumbai",
-      "niche_id": "real-estate",
-      "niche_name": "Luxury Real Estate & Villa Brokerages",
-      "angle": "local_speed",
-      "date": "2026-12-16",
-      "path": "/home/runner/work/autovideo/autovideo/output/blogs/mumbai-real-estate-local-speed.md"
-    },
-    {
       "slug": "hyderabad-real-estate-local-speed",
       "filename": "hyderabad-real-estate-local-speed.md",
       "title": "Why Hyderabad Luxury Real Estate & Villa Brokerages Businesses Lose Customers to Slow Mobile Websites",
@@ -611,18 +599,30 @@
       "angle": "local_speed",
       "date": "2026-12-19",
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/dubai-b2b-exporters-local-speed.md"
+    },
+    {
+      "slug": "mumbai-real-estate-local-speed",
+      "filename": "mumbai-real-estate-local-speed.md",
+      "title": "Why Mumbai Luxury Real Estate & Villa Brokerages Businesses Lose Customers to Slow Mobile Websites",
+      "city_id": "mumbai",
+      "city_name": "Mumbai",
+      "niche_id": "real-estate",
+      "niche_name": "Luxury Real Estate & Villa Brokerages",
+      "angle": "local_speed",
+      "date": "2026-12-20",
+      "path": "/home/runner/work/autovideo/autovideo/output/blogs/mumbai-real-estate-local-speed.md"
     }
   ],
   "last_generated": {
-    "slug": "dubai-b2b-exporters-local-speed",
-    "filename": "dubai-b2b-exporters-local-speed.md",
-    "title": "Why Dubai B2B Manufacturers & Global Industrial Exporters Businesses Lose Customers to Slow Mobile Websites",
-    "city_id": "dubai",
-    "city_name": "Dubai",
-    "niche_id": "b2b-exporters",
-    "niche_name": "B2B Manufacturers & Global Industrial Exporters",
+    "slug": "mumbai-real-estate-local-speed",
+    "filename": "mumbai-real-estate-local-speed.md",
+    "title": "Why Mumbai Luxury Real Estate & Villa Brokerages Businesses Lose Customers to Slow Mobile Websites",
+    "city_id": "mumbai",
+    "city_name": "Mumbai",
+    "niche_id": "real-estate",
+    "niche_name": "Luxury Real Estate & Villa Brokerages",
     "angle": "local_speed",
-    "date": "2026-12-19",
-    "path": "/home/runner/work/autovideo/autovideo/output/blogs/dubai-b2b-exporters-local-speed.md"
+    "date": "2026-12-20",
+    "path": "/home/runner/work/autovideo/autovideo/output/blogs/mumbai-real-estate-local-speed.md"
   }
 }

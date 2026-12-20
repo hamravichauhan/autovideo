@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-19T08:21:17.046415",
-  "duration_seconds": 244.5,
+  "timestamp": "2026-12-20T08:37:10.040592",
+  "duration_seconds": 229.71,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "AVIF Image Format Becomes Universally Supported Across All Browsers & Devices"
+    "headline": "Cross-Document View Transitions: Native App Animations Across Multi-Page Apps"
   },
   "local_track": {
     "status": "completed",
-    "city": "Dubai",
-    "niche": "B2B Manufacturers & Global Industrial Exporters"
+    "city": "Mumbai",
+    "niche": "Luxury Real Estate & Villa Brokerages"
   }
 }
