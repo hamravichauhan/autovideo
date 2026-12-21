@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-20T08:37:10.040592",
-  "duration_seconds": 229.71,
+  "timestamp": "2026-12-21T09:25:52.386059",
+  "duration_seconds": 221.96,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "Cross-Document View Transitions: Native App Animations Across Multi-Page Apps"
+    "headline": "Interaction to Next Paint (INP) is Live: Why 73% of Sluggish Sites Fail"
   },
   "local_track": {
     "status": "completed",
-    "city": "Mumbai",
-    "niche": "Luxury Real Estate & Villa Brokerages"
+    "city": "Dubai",
+    "niche": "Boutique Fashion & Designer Labels"
   }
 }

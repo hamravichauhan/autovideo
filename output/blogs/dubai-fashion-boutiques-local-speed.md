@@ -1,7 +1,7 @@
 ---
 title: "Why Dubai Boutique Fashion & Designer Labels Businesses Lose Customers to Slow Mobile Websites"
 slug: "dubai-fashion-boutiques-local-speed"
-date: "2026-10-28"
+date: "2026-12-21"
 author: "ExtrovertNerd"
 category: "Mobile Performance & Core Web Vitals"
 city: "Dubai"
