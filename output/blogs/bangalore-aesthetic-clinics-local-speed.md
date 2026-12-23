@@ -1,7 +1,7 @@
 ---
 title: "Why Bangalore Cosmetic, Dermatology & Aesthetic Medicine Clinics Businesses Lose Customers to Slow Mobile Websites"
 slug: "bangalore-aesthetic-clinics-local-speed"
-date: "2026-12-06"
+date: "2026-12-23"
 author: "ExtrovertNerd"
 category: "Mobile Performance & Core Web Vitals"
 city: "Bangalore"
