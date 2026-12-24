@@ -1,7 +1,7 @@
 ---
 title: "Why Hyderabad Boutique Hotels & Luxury Villas Businesses Lose Customers to Slow Mobile Websites"
 slug: "hyderabad-boutique-hotels-local-speed"
-date: "2026-10-21"
+date: "2026-12-24"
 author: "ExtrovertNerd"
 category: "Mobile Performance & Core Web Vitals"
 city: "Hyderabad"

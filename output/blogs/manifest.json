@@ -109,18 +109,6 @@
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/hyderabad-dental-clinics-local-speed.md"
     },
     {
-      "slug": "hyderabad-boutique-hotels-local-speed",
-      "filename": "hyderabad-boutique-hotels-local-speed.md",
-      "title": "Why Hyderabad Boutique Hotels & Luxury Villas Businesses Lose Customers to Slow Mobile Websites",
-      "city_id": "hyderabad",
-      "city_name": "Hyderabad",
-      "niche_id": "boutique-hotels",
-      "niche_name": "Boutique Hotels & Luxury Villas",
-      "angle": "local_speed",
-      "date": "2026-10-21",
-      "path": "/home/runner/work/autovideo/autovideo/output/blogs/hyderabad-boutique-hotels-local-speed.md"
-    },
-    {
       "slug": "delhi-ncr-fashion-boutiques-local-speed",
       "filename": "delhi-ncr-fashion-boutiques-local-speed.md",
       "title": "Why Delhi NCR Boutique Fashion & Designer Labels Businesses Lose Customers to Slow Mobile Websites",
@@ -611,18 +599,30 @@
       "angle": "local_speed",
       "date": "2026-12-23",
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/bangalore-aesthetic-clinics-local-speed.md"
+    },
+    {
+      "slug": "hyderabad-boutique-hotels-local-speed",
+      "filename": "hyderabad-boutique-hotels-local-speed.md",
+      "title": "Why Hyderabad Boutique Hotels & Luxury Villas Businesses Lose Customers to Slow Mobile Websites",
+      "city_id": "hyderabad",
+      "city_name": "Hyderabad",
+      "niche_id": "boutique-hotels",
+      "niche_name": "Boutique Hotels & Luxury Villas",
+      "angle": "local_speed",
+      "date": "2026-12-24",
+      "path": "/home/runner/work/autovideo/autovideo/output/blogs/hyderabad-boutique-hotels-local-speed.md"
     }
   ],
   "last_generated": {
-    "slug": "bangalore-aesthetic-clinics-local-speed",
-    "filename": "bangalore-aesthetic-clinics-local-speed.md",
-    "title": "Why Bangalore Cosmetic, Dermatology & Aesthetic Medicine Clinics Businesses Lose Customers to Slow Mobile Websites",
-    "city_id": "bangalore",
-    "city_name": "Bangalore",
-    "niche_id": "aesthetic-clinics",
-    "niche_name": "Cosmetic, Dermatology & Aesthetic Medicine Clinics",
+    "slug": "hyderabad-boutique-hotels-local-speed",
+    "filename": "hyderabad-boutique-hotels-local-speed.md",
+    "title": "Why Hyderabad Boutique Hotels & Luxury Villas Businesses Lose Customers to Slow Mobile Websites",
+    "city_id": "hyderabad",
+    "city_name": "Hyderabad",
+    "niche_id": "boutique-hotels",
+    "niche_name": "Boutique Hotels & Luxury Villas",
     "angle": "local_speed",
-    "date": "2026-12-23",
-    "path": "/home/runner/work/autovideo/autovideo/output/blogs/bangalore-aesthetic-clinics-local-speed.md"
+    "date": "2026-12-24",
+    "path": "/home/runner/work/autovideo/autovideo/output/blogs/hyderabad-boutique-hotels-local-speed.md"
   }
 }
