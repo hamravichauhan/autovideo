@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-24T09:10:02.284345",
-  "duration_seconds": 232.7,
+  "timestamp": "2026-12-25T09:21:19.666297",
+  "duration_seconds": 232.9,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "Speculation Rules API: Achieving True 0ms Page Navigation in Modern Browsers"
+    "headline": "AVIF Image Format Becomes Universally Supported Across All Browsers & Devices"
   },
   "local_track": {
     "status": "completed",
     "city": "Hyderabad",
-    "niche": "Boutique Hotels & Luxury Villas"
+    "niche": "Upscale Restaurants, Cafes & Lounges"
   }
 }

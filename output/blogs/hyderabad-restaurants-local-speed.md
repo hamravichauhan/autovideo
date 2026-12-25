@@ -1,7 +1,7 @@
 ---
 title: "Why Hyderabad Upscale Restaurants, Cafes & Lounges Businesses Lose Customers to Slow Mobile Websites"
 slug: "hyderabad-restaurants-local-speed"
-date: "2026-10-31"
+date: "2026-12-25"
 author: "ExtrovertNerd"
 category: "Mobile Performance & Core Web Vitals"
 city: "Hyderabad"
