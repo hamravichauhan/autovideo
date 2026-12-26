@@ -1,7 +1,7 @@
 ---
 title: "Why Delhi NCR Luxury Interior Designers & Architecture Studios Businesses Lose Customers to Slow Mobile Websites"
 slug: "delhi-ncr-luxury-interiors-local-speed"
-date: "2026-12-04"
+date: "2026-12-26"
 author: "ExtrovertNerd"
 category: "Mobile Performance & Core Web Vitals"
 city: "Delhi NCR"

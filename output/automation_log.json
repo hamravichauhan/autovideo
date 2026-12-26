@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-25T09:21:19.666297",
-  "duration_seconds": 232.9,
+  "timestamp": "2026-12-26T08:55:20.460722",
+  "duration_seconds": 244.21,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "AVIF Image Format Becomes Universally Supported Across All Browsers & Devices"
+    "headline": "Cross-Document View Transitions: Native App Animations Across Multi-Page Apps"
   },
   "local_track": {
     "status": "completed",
-    "city": "Hyderabad",
-    "niche": "Upscale Restaurants, Cafes & Lounges"
+    "city": "Delhi NCR",
+    "niche": "Luxury Interior Designers & Architecture Studios"
   }
 }
