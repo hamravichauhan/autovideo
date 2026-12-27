@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-26T08:55:20.460722",
-  "duration_seconds": 244.21,
+  "timestamp": "2026-12-27T09:14:44.853531",
+  "duration_seconds": 231.88,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "Cross-Document View Transitions: Native App Animations Across Multi-Page Apps"
+    "headline": "Interaction to Next Paint (INP) is Live: Why 73% of Sluggish Sites Fail"
   },
   "local_track": {
     "status": "completed",
-    "city": "Delhi NCR",
-    "niche": "Luxury Interior Designers & Architecture Studios"
+    "city": "Bangalore",
+    "niche": "Premium Dental, Cosmetic & Wellness Clinics"
   }
 }

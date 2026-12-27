@@ -1,7 +1,7 @@
 ---
 title: "Why Bangalore Premium Dental, Cosmetic & Wellness Clinics Businesses Lose Customers to Slow Mobile Websites"
 slug: "bangalore-dental-clinics-local-speed"
-date: "2026-11-11"
+date: "2026-12-27"
 author: "ExtrovertNerd"
 category: "Mobile Performance & Core Web Vitals"
 city: "Bangalore"

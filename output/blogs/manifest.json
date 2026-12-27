@@ -241,18 +241,6 @@
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/goa-boutique-hotels-local-speed.md"
     },
     {
-      "slug": "bangalore-dental-clinics-local-speed",
-      "filename": "bangalore-dental-clinics-local-speed.md",
-      "title": "Why Bangalore Premium Dental, Cosmetic & Wellness Clinics Businesses Lose Customers to Slow Mobile Websites",
-      "city_id": "bangalore",
-      "city_name": "Bangalore",
-      "niche_id": "dental-clinics",
-      "niche_name": "Premium Dental, Cosmetic & Wellness Clinics",
-      "angle": "local_speed",
-      "date": "2026-11-11",
-      "path": "/home/runner/work/autovideo/autovideo/output/blogs/bangalore-dental-clinics-local-speed.md"
-    },
-    {
       "slug": "mumbai-fashion-boutiques-local-speed",
       "filename": "mumbai-fashion-boutiques-local-speed.md",
       "title": "Why Mumbai Boutique Fashion & Designer Labels Businesses Lose Customers to Slow Mobile Websites",
@@ -611,18 +599,30 @@
       "angle": "local_speed",
       "date": "2026-12-26",
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-luxury-interiors-local-speed.md"
+    },
+    {
+      "slug": "bangalore-dental-clinics-local-speed",
+      "filename": "bangalore-dental-clinics-local-speed.md",
+      "title": "Why Bangalore Premium Dental, Cosmetic & Wellness Clinics Businesses Lose Customers to Slow Mobile Websites",
+      "city_id": "bangalore",
+      "city_name": "Bangalore",
+      "niche_id": "dental-clinics",
+      "niche_name": "Premium Dental, Cosmetic & Wellness Clinics",
+      "angle": "local_speed",
+      "date": "2026-12-27",
+      "path": "/home/runner/work/autovideo/autovideo/output/blogs/bangalore-dental-clinics-local-speed.md"
     }
   ],
   "last_generated": {
-    "slug": "delhi-ncr-luxury-interiors-local-speed",
-    "filename": "delhi-ncr-luxury-interiors-local-speed.md",
-    "title": "Why Delhi NCR Luxury Interior Designers & Architecture Studios Businesses Lose Customers to Slow Mobile Websites",
-    "city_id": "delhi-ncr",
-    "city_name": "Delhi NCR",
-    "niche_id": "luxury-interiors",
-    "niche_name": "Luxury Interior Designers & Architecture Studios",
+    "slug": "bangalore-dental-clinics-local-speed",
+    "filename": "bangalore-dental-clinics-local-speed.md",
+    "title": "Why Bangalore Premium Dental, Cosmetic & Wellness Clinics Businesses Lose Customers to Slow Mobile Websites",
+    "city_id": "bangalore",
+    "city_name": "Bangalore",
+    "niche_id": "dental-clinics",
+    "niche_name": "Premium Dental, Cosmetic & Wellness Clinics",
     "angle": "local_speed",
-    "date": "2026-12-26",
-    "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-luxury-interiors-local-speed.md"
+    "date": "2026-12-27",
+    "path": "/home/runner/work/autovideo/autovideo/output/blogs/bangalore-dental-clinics-local-speed.md"
   }
 }
