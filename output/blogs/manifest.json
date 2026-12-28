@@ -181,18 +181,6 @@
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/goa-real-estate-local-speed.md"
     },
     {
-      "slug": "delhi-ncr-dental-clinics-local-speed",
-      "filename": "delhi-ncr-dental-clinics-local-speed.md",
-      "title": "Why Delhi NCR Premium Dental, Cosmetic & Wellness Clinics Businesses Lose Customers to Slow Mobile Websites",
-      "city_id": "delhi-ncr",
-      "city_name": "Delhi NCR",
-      "niche_id": "dental-clinics",
-      "niche_name": "Premium Dental, Cosmetic & Wellness Clinics",
-      "angle": "local_speed",
-      "date": "2026-11-03",
-      "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-dental-clinics-local-speed.md"
-    },
-    {
       "slug": "dubai-real-estate-local-speed",
       "filename": "dubai-real-estate-local-speed.md",
       "title": "Why Dubai Luxury Real Estate & Villa Brokerages Businesses Lose Customers to Slow Mobile Websites",
@@ -611,18 +599,30 @@
       "angle": "local_speed",
       "date": "2026-12-27",
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/bangalore-dental-clinics-local-speed.md"
+    },
+    {
+      "slug": "delhi-ncr-dental-clinics-local-speed",
+      "filename": "delhi-ncr-dental-clinics-local-speed.md",
+      "title": "Why Delhi NCR Premium Dental, Cosmetic & Wellness Clinics Businesses Lose Customers to Slow Mobile Websites",
+      "city_id": "delhi-ncr",
+      "city_name": "Delhi NCR",
+      "niche_id": "dental-clinics",
+      "niche_name": "Premium Dental, Cosmetic & Wellness Clinics",
+      "angle": "local_speed",
+      "date": "2026-12-28",
+      "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-dental-clinics-local-speed.md"
     }
   ],
   "last_generated": {
-    "slug": "bangalore-dental-clinics-local-speed",
-    "filename": "bangalore-dental-clinics-local-speed.md",
-    "title": "Why Bangalore Premium Dental, Cosmetic & Wellness Clinics Businesses Lose Customers to Slow Mobile Websites",
-    "city_id": "bangalore",
-    "city_name": "Bangalore",
+    "slug": "delhi-ncr-dental-clinics-local-speed",
+    "filename": "delhi-ncr-dental-clinics-local-speed.md",
+    "title": "Why Delhi NCR Premium Dental, Cosmetic & Wellness Clinics Businesses Lose Customers to Slow Mobile Websites",
+    "city_id": "delhi-ncr",
+    "city_name": "Delhi NCR",
     "niche_id": "dental-clinics",
     "niche_name": "Premium Dental, Cosmetic & Wellness Clinics",
     "angle": "local_speed",
-    "date": "2026-12-27",
-    "path": "/home/runner/work/autovideo/autovideo/output/blogs/bangalore-dental-clinics-local-speed.md"
+    "date": "2026-12-28",
+    "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-dental-clinics-local-speed.md"
   }
 }

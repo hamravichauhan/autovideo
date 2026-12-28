@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-27T09:14:44.853531",
-  "duration_seconds": 231.88,
+  "timestamp": "2026-12-28T10:09:12.328202",
+  "duration_seconds": 234.0,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "Interaction to Next Paint (INP) is Live: Why 73% of Sluggish Sites Fail"
+    "headline": "HTTP/3 & QUIC Now Powers Over 35% of Global Web Traffic"
   },
   "local_track": {
     "status": "completed",
-    "city": "Bangalore",
+    "city": "Delhi NCR",
     "niche": "Premium Dental, Cosmetic & Wellness Clinics"
   }
 }
