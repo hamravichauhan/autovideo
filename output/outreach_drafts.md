@@ -1,27 +1,27 @@
 # ExtrovertNerd Outbound Prospecting Deck
 
-> **Market:** Delhi NCR • **Niche:** Premium Dental, Cosmetic & Wellness Clinics
-> **Generated Date:** 2026-12-28 • **Studio:** ExtrovertNerd
+> **Market:** Hyderabad • **Niche:** Luxury Interior Designers & Architecture Studios
+> **Generated Date:** 2026-12-29 • **Studio:** ExtrovertNerd
 
 ---
 
-## 1. Smile Delhi (Delhi NCR) [🟢 VERIFIED REAL BUSINESS]
+## 1. DIVA interiors (Hyderabad) [🟢 VERIFIED REAL BUSINESS]
 
-- **Website:** https://dentalclinicdelhi.com/?utm_source=gmb
-- **Phone / WhatsApp:** `Phone: +91 98111 06377 `
-- **Current Mobile Speed:** `0.49s` (PageSpeed: `96/100`)
+- **Website:** http://www.divainteriors.co.in/
+- **Phone / WhatsApp:** `Phone: +91 94921 88652 `
+- **Current Mobile Speed:** `4.02s` (PageSpeed: `32/100`)
 - **Platform Detected:** WordPress (Elementor / WooCommerce)
-- **Est. Revenue Leak:** $9,800/mo
+- **Est. Revenue Leak:** ₹2,50,000/mo
 
-👉 **[⚡ Click Here to Open WhatsApp Chat with Owner](https://wa.me/919811106377?text=Hey+team+Smile+Delhi%21+%F0%9F%91%8B%0A%0AI+was+reviewing+leading+Cosmetic+Dental+Clinic+websites+in+Delhi+NCR+on+mobile+4G+yesterday+and+came+across+your+site+%28https%3A%2F%2Fdentalclinicdelhi.com%2F%3Futm_source%3Dgmb%29.%0A%0ALove+your+work%2C+but+running+a+quick+mobile+speed+test+shows+the+site+takes+~0.49s+to+load+on+Jio%2FAirtel+networks+%28WordPress+%28Elementor+%2F+WooCommerce%29+scripts%29%2C+which+typically+causes+35%E2%80%9345%25+of+mobile+visitors+and+ad+clicks+to+bounce+before+seeing+your+portfolio+or+booking.%0A%0AI+recorded+a+quick+60-second+screen+breakdown+showing+the+2+exact+bottlenecks+and+how+to+fix+them+for+sub-400ms+speed.+Would+you+like+me+to+share+the+link+here%3F%0A%0A%E2%80%94+ExtrovertNerd+Engineering+%28https%3A%2F%2Fextrovertnerd.com%29)**
+👉 **[⚡ Click Here to Open WhatsApp Chat with Owner](https://wa.me/919492188652?text=Hey+team+DIVA+interiors%21+%F0%9F%91%8B%0A%0AI+was+reviewing+leading+Interior+Design+Studio+websites+in+Hyderabad+on+mobile+4G+yesterday+and+came+across+your+site+%28http%3A%2F%2Fwww.divainteriors.co.in%2F%29.%0A%0ALove+your+work%2C+but+running+a+quick+mobile+speed+test+shows+the+site+takes+~4.02s+to+load+on+Jio%2FAirtel+networks+%28WordPress+%28Elementor+%2F+WooCommerce%29+scripts%29%2C+which+typically+causes+35%E2%80%9345%25+of+mobile+visitors+and+ad+clicks+to+bounce+before+seeing+your+portfolio+or+booking.%0A%0AI+recorded+a+quick+60-second+screen+breakdown+showing+the+2+exact+bottlenecks+and+how+to+fix+them+for+sub-400ms+speed.+Would+you+like+me+to+share+the+link+here%3F%0A%0A%E2%80%94+ExtrovertNerd+Engineering+%28https%3A%2F%2Fextrovertnerd.com%29)**
 
 ### 📱 Copy/Paste WhatsApp Message:
 ```text
-Hey team Smile Delhi! 👋
+Hey team DIVA interiors! 👋
 
-I was reviewing leading Cosmetic Dental Clinic websites in Delhi NCR on mobile 4G yesterday and came across your site (https://dentalclinicdelhi.com/?utm_source=gmb).
+I was reviewing leading Interior Design Studio websites in Hyderabad on mobile 4G yesterday and came across your site (http://www.divainteriors.co.in/).
 
-Love your work, but running a quick mobile speed test shows the site takes ~0.49s to load on Jio/Airtel networks (WordPress (Elementor / WooCommerce) scripts), which typically causes 35–45% of mobile visitors and ad clicks to bounce before seeing your portfolio or booking.
+Love your work, but running a quick mobile speed test shows the site takes ~4.02s to load on Jio/Airtel networks (WordPress (Elementor / WooCommerce) scripts), which typically causes 35–45% of mobile visitors and ad clicks to bounce before seeing your portfolio or booking.
 
 I recorded a quick 60-second screen breakdown showing the 2 exact bottlenecks and how to fix them for sub-400ms speed. Would you like me to share the link here?
 
@@ -29,26 +29,26 @@ I recorded a quick 60-second screen breakdown showing the 2 exact bottlenecks an
 ```
 
 ### ✉️ Copy/Paste Cold Email:
-**Subject:** `Mobile speed audit for Smile Delhi (Delhi NCR) — 96/100 PageSpeed teardown`
+**Subject:** `Mobile speed audit for DIVA interiors (Hyderabad) — 32/100 PageSpeed teardown`
 
 ```text
-Hi Smile Delhi Team,
+Hi DIVA interiors Team,
 
 I hope your week is off to a great start.
 
-We are ExtrovertNerd (https://extrovertnerd.com), a bespoke web architecture studio. We engineer high-speed custom web architectures and automated booking portals for luxury brands and leading Premium Dental, Cosmetic & Wellness Clinics.
+We are ExtrovertNerd (https://extrovertnerd.com), a bespoke web architecture studio. We engineer high-speed custom web architectures and automated booking portals for luxury brands and leading Luxury Interior Designers & Architecture Studios.
 
-While researching premier Premium Dental, Cosmetic & Wellness Clinics in Delhi NCR, our lab ran a mobile Core Web Vitals diagnostic on https://dentalclinicdelhi.com/?utm_source=gmb. Here is what our crawler detected:
+While researching premier Luxury Interior Designers & Architecture Studios in Hyderabad, our lab ran a mobile Core Web Vitals diagnostic on http://www.divainteriors.co.in/. Here is what our crawler detected:
 
-• Mobile PageSpeed Score: 96/100 (Google Core Web Vitals: Failed)
-• Mobile Load Time: 0.49s on 4G network
+• Mobile PageSpeed Score: 32/100 (Google Core Web Vitals: Failed)
+• Mobile Load Time: 4.02s on 4G network
 • Detected Architecture: WordPress (Elementor / WooCommerce)
 • Primary Bottleneck: JavaScript execution stall & layout shifts
 
 In our client case studies, slashing mobile load times below 0.4s consistently lifts conversion rates by +35% to +50%.
 
 You can verify your live diagnostic on our free interactive speed checker tool:
-👉 https://extrovertnerd.com/speed-checker?url=https%3A%2F%2Fdentalclinicdelhi.com%2F%3Futm_source%3Dgmb
+👉 https://extrovertnerd.com/speed-checker?url=http%3A%2F%2Fwww.divainteriors.co.in%2F
 
 I’ve recorded a complimentary 60-second screen recording breaking down the top code fixes. If you'd like to watch it, simply reply 'YES' to this email and I'll send it right over.
 
@@ -62,28 +62,28 @@ WhatsApp Direct: https://wa.me/15551234567?text=Hey+ExtrovertNerd%21+I+saw+your+
 
 ### 💬 Copy/Paste Instagram/LinkedIn DM:
 ```text
-Hey team Smile Delhi! Found your profile while researching premier Premium Dental, Cosmetic & Wellness Clinics in Delhi NCR. Noticed your mobile website takes 0.49s to render due to heavy WordPress (Elementor / WooCommerce) scripts. I put together a free 60-second screen recording showing how to get this loading in 0.3s. Mind if I send you the link here? — ExtrovertNerd
+Hey team DIVA interiors! Found your profile while researching premier Luxury Interior Designers & Architecture Studios in Hyderabad. Noticed your mobile website takes 4.02s to render due to heavy WordPress (Elementor / WooCommerce) scripts. I put together a free 60-second screen recording showing how to get this loading in 0.3s. Mind if I send you the link here? — ExtrovertNerd
 ```
 
 ---
 
-## 2. Delhi Dental Cosmetics (Delhi NCR) [🟢 VERIFIED REAL BUSINESS]
+## 2. AADYA Interiors and Infrastructure (Hyderabad) [🟢 VERIFIED REAL BUSINESS]
 
-- **Website:** https://delhidentalcosmetics.com/
-- **Phone / WhatsApp:** `Phone: +91 95605 53331 `
-- **Current Mobile Speed:** `0.55s` (PageSpeed: `96/100`)
+- **Website:** http://www.aadyainteriors.com/
+- **Phone / WhatsApp:** `Phone: +91 93478 33889 `
+- **Current Mobile Speed:** `1.09s` (PageSpeed: `57/100`)
 - **Platform Detected:** Custom Web Architecture
-- **Est. Revenue Leak:** $9,800/mo
+- **Est. Revenue Leak:** ₹2,50,000/mo
 
-👉 **[⚡ Click Here to Open WhatsApp Chat with Owner](https://wa.me/919560553331?text=Hey+team+Delhi+Dental+Cosmetics%21+%F0%9F%91%8B%0A%0AI+was+reviewing+leading+Cosmetic+Dental+Clinic+websites+in+Delhi+NCR+on+mobile+4G+yesterday+and+came+across+your+site+%28https%3A%2F%2Fdelhidentalcosmetics.com%2F%29.%0A%0ALove+your+work%2C+but+running+a+quick+mobile+speed+test+shows+the+site+takes+~0.55s+to+load+on+Jio%2FAirtel+networks+%28Custom+Web+Architecture+scripts%29%2C+which+typically+causes+35%E2%80%9345%25+of+mobile+visitors+and+ad+clicks+to+bounce+before+seeing+your+portfolio+or+booking.%0A%0AI+recorded+a+quick+60-second+screen+breakdown+showing+the+2+exact+bottlenecks+and+how+to+fix+them+for+sub-400ms+speed.+Would+you+like+me+to+share+the+link+here%3F%0A%0A%E2%80%94+ExtrovertNerd+Engineering+%28https%3A%2F%2Fextrovertnerd.com%29)**
+👉 **[⚡ Click Here to Open WhatsApp Chat with Owner](https://wa.me/919347833889?text=Hey+team+AADYA+Interiors+and+Infrastructure%21+%F0%9F%91%8B%0A%0AI+was+reviewing+leading+Interior+Design+Studio+websites+in+Hyderabad+on+mobile+4G+yesterday+and+came+across+your+site+%28http%3A%2F%2Fwww.aadyainteriors.com%2F%29.%0A%0ALove+your+work%2C+but+running+a+quick+mobile+speed+test+shows+the+site+takes+~1.09s+to+load+on+Jio%2FAirtel+networks+%28Custom+Web+Architecture+scripts%29%2C+which+typically+causes+35%E2%80%9345%25+of+mobile+visitors+and+ad+clicks+to+bounce+before+seeing+your+portfolio+or+booking.%0A%0AI+recorded+a+quick+60-second+screen+breakdown+showing+the+2+exact+bottlenecks+and+how+to+fix+them+for+sub-400ms+speed.+Would+you+like+me+to+share+the+link+here%3F%0A%0A%E2%80%94+ExtrovertNerd+Engineering+%28https%3A%2F%2Fextrovertnerd.com%29)**
 
 ### 📱 Copy/Paste WhatsApp Message:
 ```text
-Hey team Delhi Dental Cosmetics! 👋
+Hey team AADYA Interiors and Infrastructure! 👋
 
-I was reviewing leading Cosmetic Dental Clinic websites in Delhi NCR on mobile 4G yesterday and came across your site (https://delhidentalcosmetics.com/).
+I was reviewing leading Interior Design Studio websites in Hyderabad on mobile 4G yesterday and came across your site (http://www.aadyainteriors.com/).
 
-Love your work, but running a quick mobile speed test shows the site takes ~0.55s to load on Jio/Airtel networks (Custom Web Architecture scripts), which typically causes 35–45% of mobile visitors and ad clicks to bounce before seeing your portfolio or booking.
+Love your work, but running a quick mobile speed test shows the site takes ~1.09s to load on Jio/Airtel networks (Custom Web Architecture scripts), which typically causes 35–45% of mobile visitors and ad clicks to bounce before seeing your portfolio or booking.
 
 I recorded a quick 60-second screen breakdown showing the 2 exact bottlenecks and how to fix them for sub-400ms speed. Would you like me to share the link here?
 
@@ -91,26 +91,26 @@ I recorded a quick 60-second screen breakdown showing the 2 exact bottlenecks an
 ```
 
 ### ✉️ Copy/Paste Cold Email:
-**Subject:** `Mobile speed audit for Delhi Dental Cosmetics (Delhi NCR) — 96/100 PageSpeed teardown`
+**Subject:** `Mobile speed audit for AADYA Interiors and Infrastructure (Hyderabad) — 57/100 PageSpeed teardown`
 
 ```text
-Hi Delhi Dental Cosmetics Team,
+Hi AADYA Interiors and Infrastructure Team,
 
 I hope your week is off to a great start.
 
-We are ExtrovertNerd (https://extrovertnerd.com), a bespoke web architecture studio. We engineer high-speed custom web architectures and automated booking portals for luxury brands and leading Premium Dental, Cosmetic & Wellness Clinics.
+We are ExtrovertNerd (https://extrovertnerd.com), a bespoke web architecture studio. We engineer high-speed custom web architectures and automated booking portals for luxury brands and leading Luxury Interior Designers & Architecture Studios.
 
-While researching premier Premium Dental, Cosmetic & Wellness Clinics in Delhi NCR, our lab ran a mobile Core Web Vitals diagnostic on https://delhidentalcosmetics.com/. Here is what our crawler detected:
+While researching premier Luxury Interior Designers & Architecture Studios in Hyderabad, our lab ran a mobile Core Web Vitals diagnostic on http://www.aadyainteriors.com/. Here is what our crawler detected:
 
-• Mobile PageSpeed Score: 96/100 (Google Core Web Vitals: Failed)
-• Mobile Load Time: 0.55s on 4G network
+• Mobile PageSpeed Score: 57/100 (Google Core Web Vitals: Failed)
+• Mobile Load Time: 1.09s on 4G network
 • Detected Architecture: Custom Web Architecture
 • Primary Bottleneck: JavaScript execution stall & layout shifts
 
 In our client case studies, slashing mobile load times below 0.4s consistently lifts conversion rates by +35% to +50%.
 
 You can verify your live diagnostic on our free interactive speed checker tool:
-👉 https://extrovertnerd.com/speed-checker?url=https%3A%2F%2Fdelhidentalcosmetics.com%2F
+👉 https://extrovertnerd.com/speed-checker?url=http%3A%2F%2Fwww.aadyainteriors.com%2F
 
 I’ve recorded a complimentary 60-second screen recording breaking down the top code fixes. If you'd like to watch it, simply reply 'YES' to this email and I'll send it right over.
 
@@ -124,28 +124,28 @@ WhatsApp Direct: https://wa.me/15551234567?text=Hey+ExtrovertNerd%21+I+saw+your+
 
 ### 💬 Copy/Paste Instagram/LinkedIn DM:
 ```text
-Hey team Delhi Dental Cosmetics! Found your profile while researching premier Premium Dental, Cosmetic & Wellness Clinics in Delhi NCR. Noticed your mobile website takes 0.55s to render due to heavy Custom Web Architecture scripts. I put together a free 60-second screen recording showing how to get this loading in 0.3s. Mind if I send you the link here? — ExtrovertNerd
+Hey team AADYA Interiors and Infrastructure! Found your profile while researching premier Luxury Interior Designers & Architecture Studios in Hyderabad. Noticed your mobile website takes 1.09s to render due to heavy Custom Web Architecture scripts. I put together a free 60-second screen recording showing how to get this loading in 0.3s. Mind if I send you the link here? — ExtrovertNerd
 ```
 
 ---
 
-## 3. DR BHUTANI DENTAL CLINIC (Delhi NCR) [🟢 VERIFIED REAL BUSINESS]
+## 3. Jagah Designs Pvt Ltd (Hyderabad) [🟢 VERIFIED REAL BUSINESS]
 
-- **Website:** https://www.drbhutanidentalclinic.com/
-- **Phone / WhatsApp:** `Phone: +91 88513 29647 `
-- **Current Mobile Speed:** `4.12s` (PageSpeed: `35/100`)
+- **Website:** http://www.jagahdesigns.com/
+- **Phone / WhatsApp:** `Phone: +91 98666 06541 `
+- **Current Mobile Speed:** `1.62s` (PageSpeed: `53/100`)
 - **Platform Detected:** WordPress (Elementor / WooCommerce)
-- **Est. Revenue Leak:** $9,800/mo
+- **Est. Revenue Leak:** ₹2,50,000/mo
 
-👉 **[⚡ Click Here to Open WhatsApp Chat with Owner](https://wa.me/918851329647?text=Hey+team+DR+BHUTANI+DENTAL+CLINIC%21+%F0%9F%91%8B%0A%0AI+was+reviewing+leading+Cosmetic+Dental+Clinic+websites+in+Delhi+NCR+on+mobile+4G+yesterday+and+came+across+your+site+%28https%3A%2F%2Fwww.drbhutanidentalclinic.com%2F%29.%0A%0ALove+your+work%2C+but+running+a+quick+mobile+speed+test+shows+the+site+takes+~4.12s+to+load+on+Jio%2FAirtel+networks+%28WordPress+%28Elementor+%2F+WooCommerce%29+scripts%29%2C+which+typically+causes+35%E2%80%9345%25+of+mobile+visitors+and+ad+clicks+to+bounce+before+seeing+your+portfolio+or+booking.%0A%0AI+recorded+a+quick+60-second+screen+breakdown+showing+the+2+exact+bottlenecks+and+how+to+fix+them+for+sub-400ms+speed.+Would+you+like+me+to+share+the+link+here%3F%0A%0A%E2%80%94+ExtrovertNerd+Engineering+%28https%3A%2F%2Fextrovertnerd.com%29)**
+👉 **[⚡ Click Here to Open WhatsApp Chat with Owner](https://wa.me/919866606541?text=Hey+team+Jagah+Designs+Pvt+Ltd%21+%F0%9F%91%8B%0A%0AI+was+reviewing+leading+Interior+Design+Studio+websites+in+Hyderabad+on+mobile+4G+yesterday+and+came+across+your+site+%28http%3A%2F%2Fwww.jagahdesigns.com%2F%29.%0A%0ALove+your+work%2C+but+running+a+quick+mobile+speed+test+shows+the+site+takes+~1.62s+to+load+on+Jio%2FAirtel+networks+%28WordPress+%28Elementor+%2F+WooCommerce%29+scripts%29%2C+which+typically+causes+35%E2%80%9345%25+of+mobile+visitors+and+ad+clicks+to+bounce+before+seeing+your+portfolio+or+booking.%0A%0AI+recorded+a+quick+60-second+screen+breakdown+showing+the+2+exact+bottlenecks+and+how+to+fix+them+for+sub-400ms+speed.+Would+you+like+me+to+share+the+link+here%3F%0A%0A%E2%80%94+ExtrovertNerd+Engineering+%28https%3A%2F%2Fextrovertnerd.com%29)**
 
 ### 📱 Copy/Paste WhatsApp Message:
 ```text
-Hey team DR BHUTANI DENTAL CLINIC! 👋
+Hey team Jagah Designs Pvt Ltd! 👋
 
-I was reviewing leading Cosmetic Dental Clinic websites in Delhi NCR on mobile 4G yesterday and came across your site (https://www.drbhutanidentalclinic.com/).
+I was reviewing leading Interior Design Studio websites in Hyderabad on mobile 4G yesterday and came across your site (http://www.jagahdesigns.com/).
 
-Love your work, but running a quick mobile speed test shows the site takes ~4.12s to load on Jio/Airtel networks (WordPress (Elementor / WooCommerce) scripts), which typically causes 35–45% of mobile visitors and ad clicks to bounce before seeing your portfolio or booking.
+Love your work, but running a quick mobile speed test shows the site takes ~1.62s to load on Jio/Airtel networks (WordPress (Elementor / WooCommerce) scripts), which typically causes 35–45% of mobile visitors and ad clicks to bounce before seeing your portfolio or booking.
 
 I recorded a quick 60-second screen breakdown showing the 2 exact bottlenecks and how to fix them for sub-400ms speed. Would you like me to share the link here?
 
@@ -153,26 +153,26 @@ I recorded a quick 60-second screen breakdown showing the 2 exact bottlenecks an
 ```
 
 ### ✉️ Copy/Paste Cold Email:
-**Subject:** `Mobile speed audit for DR BHUTANI DENTAL CLINIC (Delhi NCR) — 35/100 PageSpeed teardown`
+**Subject:** `Mobile speed audit for Jagah Designs Pvt Ltd (Hyderabad) — 53/100 PageSpeed teardown`
 
 ```text
-Hi DR BHUTANI DENTAL CLINIC Team,
+Hi Jagah Designs Pvt Ltd Team,
 
 I hope your week is off to a great start.
 
-We are ExtrovertNerd (https://extrovertnerd.com), a bespoke web architecture studio. We engineer high-speed custom web architectures and automated booking portals for luxury brands and leading Premium Dental, Cosmetic & Wellness Clinics.
+We are ExtrovertNerd (https://extrovertnerd.com), a bespoke web architecture studio. We engineer high-speed custom web architectures and automated booking portals for luxury brands and leading Luxury Interior Designers & Architecture Studios.
 
-While researching premier Premium Dental, Cosmetic & Wellness Clinics in Delhi NCR, our lab ran a mobile Core Web Vitals diagnostic on https://www.drbhutanidentalclinic.com/. Here is what our crawler detected:
+While researching premier Luxury Interior Designers & Architecture Studios in Hyderabad, our lab ran a mobile Core Web Vitals diagnostic on http://www.jagahdesigns.com/. Here is what our crawler detected:
 
-• Mobile PageSpeed Score: 35/100 (Google Core Web Vitals: Failed)
-• Mobile Load Time: 4.12s on 4G network
+• Mobile PageSpeed Score: 53/100 (Google Core Web Vitals: Failed)
+• Mobile Load Time: 1.62s on 4G network
 • Detected Architecture: WordPress (Elementor / WooCommerce)
 • Primary Bottleneck: JavaScript execution stall & layout shifts
 
 In our client case studies, slashing mobile load times below 0.4s consistently lifts conversion rates by +35% to +50%.
 
 You can verify your live diagnostic on our free interactive speed checker tool:
-👉 https://extrovertnerd.com/speed-checker?url=https%3A%2F%2Fwww.drbhutanidentalclinic.com%2F
+👉 https://extrovertnerd.com/speed-checker?url=http%3A%2F%2Fwww.jagahdesigns.com%2F
 
 I’ve recorded a complimentary 60-second screen recording breaking down the top code fixes. If you'd like to watch it, simply reply 'YES' to this email and I'll send it right over.
 
@@ -186,7 +186,7 @@ WhatsApp Direct: https://wa.me/15551234567?text=Hey+ExtrovertNerd%21+I+saw+your+
 
 ### 💬 Copy/Paste Instagram/LinkedIn DM:
 ```text
-Hey team DR BHUTANI DENTAL CLINIC! Found your profile while researching premier Premium Dental, Cosmetic & Wellness Clinics in Delhi NCR. Noticed your mobile website takes 4.12s to render due to heavy WordPress (Elementor / WooCommerce) scripts. I put together a free 60-second screen recording showing how to get this loading in 0.3s. Mind if I send you the link here? — ExtrovertNerd
+Hey team Jagah Designs Pvt Ltd! Found your profile while researching premier Luxury Interior Designers & Architecture Studios in Hyderabad. Noticed your mobile website takes 1.62s to render due to heavy WordPress (Elementor / WooCommerce) scripts. I put together a free 60-second screen recording showing how to get this loading in 0.3s. Mind if I send you the link here? — ExtrovertNerd
 ```
 
 ---

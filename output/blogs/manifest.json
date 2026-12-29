@@ -445,18 +445,6 @@
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/bangalore-b2b-exporters-local-speed.md"
     },
     {
-      "slug": "hyderabad-luxury-interiors-local-speed",
-      "filename": "hyderabad-luxury-interiors-local-speed.md",
-      "title": "Why Hyderabad Luxury Interior Designers & Architecture Studios Businesses Lose Customers to Slow Mobile Websites",
-      "city_id": "hyderabad",
-      "city_name": "Hyderabad",
-      "niche_id": "luxury-interiors",
-      "niche_name": "Luxury Interior Designers & Architecture Studios",
-      "angle": "local_speed",
-      "date": "2026-12-11",
-      "path": "/home/runner/work/autovideo/autovideo/output/blogs/hyderabad-luxury-interiors-local-speed.md"
-    },
-    {
       "slug": "dubai-restaurants-local-speed",
       "filename": "dubai-restaurants-local-speed.md",
       "title": "Why Dubai Upscale Restaurants, Cafes & Lounges Businesses Lose Customers to Slow Mobile Websites",
@@ -611,18 +599,30 @@
       "angle": "local_speed",
       "date": "2026-12-28",
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-dental-clinics-local-speed.md"
+    },
+    {
+      "slug": "hyderabad-luxury-interiors-local-speed",
+      "filename": "hyderabad-luxury-interiors-local-speed.md",
+      "title": "Why Hyderabad Luxury Interior Designers & Architecture Studios Businesses Lose Customers to Slow Mobile Websites",
+      "city_id": "hyderabad",
+      "city_name": "Hyderabad",
+      "niche_id": "luxury-interiors",
+      "niche_name": "Luxury Interior Designers & Architecture Studios",
+      "angle": "local_speed",
+      "date": "2026-12-29",
+      "path": "/home/runner/work/autovideo/autovideo/output/blogs/hyderabad-luxury-interiors-local-speed.md"
     }
   ],
   "last_generated": {
-    "slug": "delhi-ncr-dental-clinics-local-speed",
-    "filename": "delhi-ncr-dental-clinics-local-speed.md",
-    "title": "Why Delhi NCR Premium Dental, Cosmetic & Wellness Clinics Businesses Lose Customers to Slow Mobile Websites",
-    "city_id": "delhi-ncr",
-    "city_name": "Delhi NCR",
-    "niche_id": "dental-clinics",
-    "niche_name": "Premium Dental, Cosmetic & Wellness Clinics",
+    "slug": "hyderabad-luxury-interiors-local-speed",
+    "filename": "hyderabad-luxury-interiors-local-speed.md",
+    "title": "Why Hyderabad Luxury Interior Designers & Architecture Studios Businesses Lose Customers to Slow Mobile Websites",
+    "city_id": "hyderabad",
+    "city_name": "Hyderabad",
+    "niche_id": "luxury-interiors",
+    "niche_name": "Luxury Interior Designers & Architecture Studios",
     "angle": "local_speed",
-    "date": "2026-12-28",
-    "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-dental-clinics-local-speed.md"
+    "date": "2026-12-29",
+    "path": "/home/runner/work/autovideo/autovideo/output/blogs/hyderabad-luxury-interiors-local-speed.md"
   }
 }
