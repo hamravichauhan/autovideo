@@ -1,7 +1,7 @@
 ---
 title: "Why Delhi NCR Premium Dental, Cosmetic & Wellness Clinics Businesses Lose Customers to Slow Mobile Websites"
 slug: "delhi-ncr-dental-clinics-local-speed"
-date: "2026-12-28"
+date: "2026-12-30"
 author: "ExtrovertNerd"
 category: "Mobile Performance & Core Web Vitals"
 city: "Delhi NCR"
