@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-30T09:43:28.354072",
-  "duration_seconds": 240.69,
+  "timestamp": "2026-12-31T09:44:10.417888",
+  "duration_seconds": 228.83,
   "dev_track": {
     "status": "completed",
     "rank": null
   },
   "news_track": {
     "status": "completed",
-    "headline": "Speculation Rules API: Achieving True 0ms Page Navigation in Modern Browsers"
+    "headline": "AVIF Image Format Becomes Universally Supported Across All Browsers & Devices"
   },
   "local_track": {
     "status": "completed",
