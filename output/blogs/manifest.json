@@ -349,18 +349,6 @@
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/mumbai-b2b-exporters-local-speed.md"
     },
     {
-      "slug": "delhi-ncr-b2b-exporters-local-speed",
-      "filename": "delhi-ncr-b2b-exporters-local-speed.md",
-      "title": "Why Delhi NCR B2B Manufacturers & Global Industrial Exporters Businesses Lose Customers to Slow Mobile Websites",
-      "city_id": "delhi-ncr",
-      "city_name": "Delhi NCR",
-      "niche_id": "b2b-exporters",
-      "niche_name": "B2B Manufacturers & Global Industrial Exporters",
-      "angle": "local_speed",
-      "date": "2026-11-30",
-      "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-b2b-exporters-local-speed.md"
-    },
-    {
       "slug": "dubai-aesthetic-clinics-local-speed",
       "filename": "dubai-aesthetic-clinics-local-speed.md",
       "title": "Why Dubai Cosmetic, Dermatology & Aesthetic Medicine Clinics Businesses Lose Customers to Slow Mobile Websites",
@@ -611,18 +599,30 @@
       "angle": "local_speed",
       "date": "2026-12-31",
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-dental-clinics-local-speed.md"
+    },
+    {
+      "slug": "delhi-ncr-b2b-exporters-local-speed",
+      "filename": "delhi-ncr-b2b-exporters-local-speed.md",
+      "title": "Why Delhi NCR B2B Manufacturers & Global Industrial Exporters Businesses Lose Customers to Slow Mobile Websites",
+      "city_id": "delhi-ncr",
+      "city_name": "Delhi NCR",
+      "niche_id": "b2b-exporters",
+      "niche_name": "B2B Manufacturers & Global Industrial Exporters",
+      "angle": "local_speed",
+      "date": "2027-01-01",
+      "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-b2b-exporters-local-speed.md"
     }
   ],
   "last_generated": {
-    "slug": "delhi-ncr-dental-clinics-local-speed",
-    "filename": "delhi-ncr-dental-clinics-local-speed.md",
-    "title": "Why Delhi NCR Premium Dental, Cosmetic & Wellness Clinics Businesses Lose Customers to Slow Mobile Websites",
+    "slug": "delhi-ncr-b2b-exporters-local-speed",
+    "filename": "delhi-ncr-b2b-exporters-local-speed.md",
+    "title": "Why Delhi NCR B2B Manufacturers & Global Industrial Exporters Businesses Lose Customers to Slow Mobile Websites",
     "city_id": "delhi-ncr",
     "city_name": "Delhi NCR",
-    "niche_id": "dental-clinics",
-    "niche_name": "Premium Dental, Cosmetic & Wellness Clinics",
+    "niche_id": "b2b-exporters",
+    "niche_name": "B2B Manufacturers & Global Industrial Exporters",
     "angle": "local_speed",
-    "date": "2026-12-31",
-    "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-dental-clinics-local-speed.md"
+    "date": "2027-01-01",
+    "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-b2b-exporters-local-speed.md"
   }
 }
