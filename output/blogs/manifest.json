@@ -553,18 +553,6 @@
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/hyderabad-restaurants-local-speed.md"
     },
     {
-      "slug": "delhi-ncr-luxury-interiors-local-speed",
-      "filename": "delhi-ncr-luxury-interiors-local-speed.md",
-      "title": "Why Delhi NCR Luxury Interior Designers & Architecture Studios Businesses Lose Customers to Slow Mobile Websites",
-      "city_id": "delhi-ncr",
-      "city_name": "Delhi NCR",
-      "niche_id": "luxury-interiors",
-      "niche_name": "Luxury Interior Designers & Architecture Studios",
-      "angle": "local_speed",
-      "date": "2026-12-26",
-      "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-luxury-interiors-local-speed.md"
-    },
-    {
       "slug": "bangalore-dental-clinics-local-speed",
       "filename": "bangalore-dental-clinics-local-speed.md",
       "title": "Why Bangalore Premium Dental, Cosmetic & Wellness Clinics Businesses Lose Customers to Slow Mobile Websites",
@@ -611,18 +599,30 @@
       "angle": "local_speed",
       "date": "2027-01-01",
       "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-b2b-exporters-local-speed.md"
+    },
+    {
+      "slug": "delhi-ncr-luxury-interiors-local-speed",
+      "filename": "delhi-ncr-luxury-interiors-local-speed.md",
+      "title": "Why Delhi NCR Luxury Interior Designers & Architecture Studios Businesses Lose Customers to Slow Mobile Websites",
+      "city_id": "delhi-ncr",
+      "city_name": "Delhi NCR",
+      "niche_id": "luxury-interiors",
+      "niche_name": "Luxury Interior Designers & Architecture Studios",
+      "angle": "local_speed",
+      "date": "2027-01-02",
+      "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-luxury-interiors-local-speed.md"
     }
   ],
   "last_generated": {
-    "slug": "delhi-ncr-b2b-exporters-local-speed",
-    "filename": "delhi-ncr-b2b-exporters-local-speed.md",
-    "title": "Why Delhi NCR B2B Manufacturers & Global Industrial Exporters Businesses Lose Customers to Slow Mobile Websites",
+    "slug": "delhi-ncr-luxury-interiors-local-speed",
+    "filename": "delhi-ncr-luxury-interiors-local-speed.md",
+    "title": "Why Delhi NCR Luxury Interior Designers & Architecture Studios Businesses Lose Customers to Slow Mobile Websites",
     "city_id": "delhi-ncr",
     "city_name": "Delhi NCR",
-    "niche_id": "b2b-exporters",
-    "niche_name": "B2B Manufacturers & Global Industrial Exporters",
+    "niche_id": "luxury-interiors",
+    "niche_name": "Luxury Interior Designers & Architecture Studios",
     "angle": "local_speed",
-    "date": "2027-01-01",
-    "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-b2b-exporters-local-speed.md"
+    "date": "2027-01-02",
+    "path": "/home/runner/work/autovideo/autovideo/output/blogs/delhi-ncr-luxury-interiors-local-speed.md"
   }
 }
